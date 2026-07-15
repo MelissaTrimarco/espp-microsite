@@ -1,11 +1,15 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Geist, Fraunces } from 'next/font/google'
-import './globals.css'
+import { Geist, Playfair_Display } from 'next/font/google'
 
 const geistSans = Geist({
   subsets: ['latin'],
   variable: '--font-geist-sans',
+})
+
+const playfairDisplay = Playfair_Display({
+  subsets: ['latin'],
+  variable: '--font-playfair-display',
 })
 
 const fraunces = Fraunces({
@@ -32,7 +36,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`light ${geistSans.variable} ${fraunces.variable} bg-background`}
+      className={`light ${geistSans.variable} ${playfairDisplay.variable} bg-background`}
     >
       <body className="antialiased font-sans">
         {children}

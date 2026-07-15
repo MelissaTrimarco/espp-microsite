@@ -50,7 +50,7 @@
   --color-orange: var(--orange);
   --color-orange-foreground: var(--orange-foreground);
   --font-sans: var(--font-geist-sans);
-  --font-serif: var(--font-fraunces);
+  --font-serif: var(--font-playfair-display);
 }
 
 :root {
