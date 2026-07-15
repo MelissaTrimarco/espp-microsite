@@ -17,7 +17,6 @@ export const metadata: Metadata = {
   title: 'ABC Company ESPP — Own a Piece of What You Build',
   description:
     'Enroll in the ABC Company Employee Stock Purchase Plan and buy company stock at a 15% discount. Estimate your growth with our calculator and review annual investor documents.',
-  generator: 'v0.app',
 }
 
 export const viewport: Viewport = {

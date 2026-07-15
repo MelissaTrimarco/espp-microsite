@@ -81,4 +81,4 @@ lib/
 
 ## Deployment
 
-This is a static, client-side site — no environment variables or database are required. Deploy it on [Vercel](https://vercel.com) by importing the repository, or use the **Publish** button in v0.
+This is a static, client-side site — no environment variables or database are required. Deploy it on any static host or [Vercel](https://vercel.com) by importing the repository.
